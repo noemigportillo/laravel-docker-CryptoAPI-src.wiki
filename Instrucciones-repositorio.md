@@ -5,6 +5,7 @@
 - Entrar en docker mediante `docker exec -it laravel-php /bin/zsh`.
 - Ejecutar pasos del README.md después del exec.
 
+Con estos pasos ya debería ir todo bien :)
 
 
 
